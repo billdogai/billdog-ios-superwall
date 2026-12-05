@@ -35,13 +35,14 @@ rule **Exact Version** `1.2.1-beta.1`, product `BillDogSuperwallIntegration`. It
 ### CocoaPods
 
 ```ruby
-pod 'BillDogSuperwallIntegration', '1.2.1-beta.1'
+pod 'BillDogSuperwallIntegration', '1.2.0-beta.1'
 ```
 
 It depends on `BillDogFull` at the same version and on `SuperwallKit` 4.x (4.0.3 or later).
 
-**CocoaPods trunk stops accepting new pods on 2 December 2026.** Versions released after that are
-on Swift Package Manager only (above); move a CocoaPods app to SPM to keep updating.
+**CocoaPods trunk has been read-only since 2 December 2026**, so `1.2.0-beta.1` is the last version on
+CocoaPods. Later versions are on Swift Package Manager only (above); move a CocoaPods app to SPM to
+keep updating.
 
 ## Use
 
