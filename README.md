@@ -16,7 +16,8 @@ Full guide: https://billdog.io/docs/superwall-integration
 Available from BillDog 1.1.1-beta.5. Use the same version as the BillDog SDK
 (`billdog-ios-spm` / the `BillDogFull` pod): this package depends on that exact
 version, and on SuperwallKit 4.0.3 or later 4.x. With Xcode 26, use SuperwallKit
-4.14.0 or later: older SuperwallKit releases don't compile with it.
+4.16.3 or later. SuperwallKit 4.18.0 and later need Xcode 26, so with an older
+Xcode pin a version below that.
 
 ### Swift Package Manager
 
@@ -45,6 +46,10 @@ CocoaPods. Later versions are on Swift Package Manager only (above); move a Coco
 keep updating.
 
 ## Use
+
+Verify your stores in **Project Settings → Settings → Store Setup**, create every product your Superwall
+paywalls sell in BillDog with the same store product ID, and attach each one to an entitlement. Without
+these steps a customer pays and the paywall keeps showing.
 
 ```swift
 import SuperwallKit
