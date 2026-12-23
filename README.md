@@ -22,7 +22,7 @@ Xcode pin a version below that.
 ### Swift Package Manager
 
 ```swift
-.package(url: "https://github.com/billdogai/billdog-ios-superwall.git", exact: "1.2.1-beta.1"),
+.package(url: "https://github.com/billdogai/billdog-ios-superwall.git", exact: "1.2.1-beta.2"),
 
 .target(name: "MyApp", dependencies: [
     .product(name: "BillDogSuperwallIntegration", package: "billdog-ios-superwall"),
@@ -30,7 +30,7 @@ Xcode pin a version below that.
 ```
 
 In Xcode: File → Add Package Dependencies → `https://github.com/billdogai/billdog-ios-superwall.git`,
-rule **Exact Version** `1.2.1-beta.1`, product `BillDogSuperwallIntegration`. It brings
+rule **Exact Version** `1.2.1-beta.2`, product `BillDogSuperwallIntegration`. It brings
 `BillDogFull` (from `billdog-ios-spm`) and `SuperwallKit` with it.
 
 ### CocoaPods
